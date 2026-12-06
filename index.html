@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>دعوتِ دستارِ حفظِ قرآن | حافظ عبد المنان و حافظ عبد المتین</title>
+    <title>تقریبِ دستارِ حفظِ قرآن و تکمیلِ عالمہ کورس | حافظ عبد المنان و حافظ عبد المتین</title>
 
     <!-- Open Graph Meta Tags for Clean WhatsApp Link Previews -->
-    <meta property="og:title" content="دعوتِ دستارِ حفظِ قرآن | حافظ عبد المنان و حافظ عبد المتین">
-    <meta property="og:description" content="بروز جمعرات، 10 دسمبر 2026ء، دوپہر 12:00 بجے بمقام جامعہ اشرفیہ، بوسن روڈ، مانکوٹ، ملتان۔ منجانب: مفتی عبد الغنی و جملہ اہلِ خانہ">
+    <meta property="og:title" content="تقریبِ دستارِ حفظِ قرآن و تکمیلِ عالمہ کورس | حافظ عبد المنان و حافظ عبد المتین">
+    <meta property="og:description" content="بروز جمعرات، 10 دسمبر 2026ء، دوپہر 12:00 بجے بمقام جامعہ اشرفیہ، بوسن روڈ، مانکوٹ، ملتان۔ تکمیلِ حفظِ قرآن و عالمہ کورس۔ منجانب: مفتی عبد الغنی و جملہ اہلِ خانہ">
     <meta property="og:type" content="website">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -708,6 +708,64 @@
             color: var(--gold-bright);
         }
 
+        /* Dignified Female Family Scholars Section (Elevated Royal Cards Matching Huffaz) */
+        .female-scholars-card {
+            max-width: 660px;
+            margin: 0 auto 28px;
+            text-align: center;
+        }
+
+        .female-scholars-heading {
+            font-size: 1.38rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        .female-scholars-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .female-scholar-item {
+            background: linear-gradient(160deg, rgba(2, 44, 34, 0.96) 0%, rgba(10, 99, 75, 0.85) 100%);
+            border: 2px solid rgba(212, 175, 55, 0.78);
+            border-radius: 22px;
+            padding: 22px 16px;
+            text-align: center;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45), inset 0 0 18px rgba(243, 229, 171, 0.08);
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .female-scholar-item:hover {
+            transform: translateY(-3px);
+            border-color: var(--gold-bright);
+        }
+
+        .female-scholar-name {
+            font-size: 1.62rem;
+            font-weight: 700;
+            margin: 6px 0 10px;
+            line-height: 1.75;
+        }
+
+        body.lang-en .female-scholar-name {
+            font-size: 1.32rem;
+            line-height: 1.4;
+        }
+
+        .female-scholar-badge {
+            display: inline-block;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--emerald-deepest);
+            background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold-metallic) 60%, var(--gold-deep) 100%);
+            border: 1px solid var(--gold-pale);
+            border-radius: 999px;
+            padding: 4px 18px;
+            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.35);
+        }
+
         /* Live Countdown Timer Section */
         .countdown-section {
             background: rgba(2, 44, 34, 0.9);
@@ -1061,6 +1119,7 @@
         /* Responsive Mobile Adjustments */
         @media (max-width: 700px) {
             .huffaz-grid,
+            .female-scholars-grid,
             .schedule-grid,
             .organizers-grid {
                 grid-template-columns: 1fr;
@@ -1200,6 +1259,16 @@
                 <circle cx="25" cy="25" r="5" fill="currentColor"/>
                 <circle cx="15" cy="52" r="2.5" fill="currentColor"/>
                 <circle cx="52" cy="15" r="2.5" fill="currentColor"/>
+            </svg>
+            <svg class="corner-ornament corner-br" viewBox="0 0 100 100" fill="none">
+                <path d="M5 95V25C5 13.9543 13.9543 5 25 5H95" stroke="currentColor" stroke-width="3"/>
+                <path d="M15 85V30C15 21.7157 21.7157 15 30 15H85" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M25 55V35C25 29.4772 29.4772 25 35 25H55" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <circle cx="25" cy="25" r="5" fill="currentColor"/>
+                <circle cx="15" cy="52" r="2.5" fill="currentColor"/>
+                <circle cx="52" cy="15" r="2.5" fill="currentColor"/>
+            </svg>
+
             <!-- Bismillah Sacred Header & Top Hadith Banner -->
             <div class="bismillah-block">
                 <div class="bismillah-arabic arabic-font">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
@@ -1225,7 +1294,7 @@
             <!-- Hero & Exclusive Guest Name Badge -->
             <section class="hero-section">
                 <div class="occasion-pill">
-                    <span id="occasion-badge">بِفَضْلِ اللّٰہِ تَعَالٰی — پُروقار تقریبِ دستارِ حفظِ قرآنِ مجید</span>
+                    <span id="occasion-badge">بِفَضْلِ اللّٰہِ تَعَالٰی — پُروقار تقریبِ دستارِ حفظِ قرآن و تکمیلِ عالمہ کورس</span>
                 </div>
 
                 <!-- Exclusive VIP Personalized Guest Badge -->
@@ -1235,12 +1304,12 @@
                 </div>
 
                 <h1 id="main-title" class="main-heading gold-gradient-text t-heading">
-                    سعادتِ عظمیٰ و تکمیلِ حفظِ قرآنِ کریم
+                    تقریبِ دستارِ حفظِ قرآن و تکمیلِ عالمہ کورس
                 </h1>
 
-                <!-- Option 2 Main Invitation Message -->
+                <!-- Single Unified Main Invitation Message (Includes Both Huffaz & Women Scholars) -->
                 <div id="intro-paragraph" class="invitation-message-box">
-                    اَلْحَمْدُ لِلّٰهِ! ہمارے دو نورِ نظر حافظ عبد المنان اور حافظ عبد المتین (پسران: حافظ عبد المجید صاحب) نے حفظِ قرآنِ کریم کی عظیم سعادت حاصل کر لی ہے۔ اس بابرکت محفلِ دستارِ حفظ میں آپ کی شرکت ہمارے لیے بے حد خوشی اور سعادت کا باعث ہوگی۔
+                    اَلْحَمْدُ لِلّٰهِ! ہمارے دو نورِ نظر حافظ عبد المنان اور حافظ عبد المتین (پسرانِ مکرم: حافظ عبد المجید صاحب، صدر و مدرس جامعہ تعلیم القرآن بستی سیاہ تھل مہوئی) نے حفظِ قرآنِ کریم کی عظیم سعادت حاصل کر لی ہے، اور ساتھ ہی ہمارے خاندان کی دو سعادت مند خواتین نے بھی حفظِ قرآنِ مجید اور عالمہ کورس کی تکمیل کا شرف حاصل کیا ہے۔ اس بابرکت محفلِ دستارِ حفظ و تکمیلِ علم میں آپ کی شرکت ہمارے لیے بے حد خوشی اور سعادت کا باعث ہوگی۔
                 </div>
 
                 <!-- Two Huffaz Brothers Cards -->
@@ -1276,6 +1345,35 @@
                 <div class="father-pill">
                     <span id="son-of-label" class="father-label">پسرانِ مکرم:</span>
                     <span id="father-name" class="father-name t-heading">حافظ عبد المجید صاحب (صدر و مدرس جامعہ تعلیم القرآن بستی سیاہ تھل مہوئی)</span>
+                </div>
+
+                <!-- Dignified Inclusion of Two Female Family Scholars (Elevated Royal Cards) -->
+                <div class="female-scholars-card">
+                    <h3 id="female-scholars-heading" class="female-scholars-heading gold-gradient-text t-heading">
+                        سعادت مند خواتین (تکمیلِ حفظ و عالمہ کورس)
+                    </h3>
+                    <div class="female-scholars-grid">
+                        <div class="female-scholar-item">
+                            <div class="quran-icon-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                </svg>
+                            </div>
+                            <h4 id="female-item-1" class="female-scholar-name gold-gradient-text t-heading">زوجۂ مفتی عبد الغنی صاحب</h4>
+                            <span id="female-badge-1" class="female-scholar-badge">تکمیلِ حفظِ قرآنِ مجید</span>
+                        </div>
+                        <div class="female-scholar-item">
+                            <div class="quran-icon-circle">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                                </svg>
+                            </div>
+                            <h4 id="female-item-2" class="female-scholar-name gold-gradient-text t-heading">زوجۂ حافظ عبد الغفار صاحب</h4>
+                            <span id="female-badge-2" class="female-scholar-badge">تکمیلِ عالمہ کورس (درسِ نظامی)</span>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -1478,9 +1576,8 @@
                     ],
                     vipGuestLabel: 'خصوصی دعوت نامہ برائے:',
                     bismillahSub: 'نَحْمَدُهُ وَنُصَلِّي عَلَى رَسُولِهِ الْكَرِيمِ',
-                    occasionBadge: 'بِفَضْلِ اللّٰہِ تَعَالٰی — پُروقار تقریبِ دستارِ حفظِ قرآنِ مجید',
-                    mainTitle: 'سعادتِ عظمیٰ و تکمیلِ حفظِ قرآنِ کریم',
-                    intro: 'اَلْحَمْدُ لِلّٰهِ! ہمارے دو نورِ نظر حافظ عبد المنان اور حافظ عبد المتین (پسران: حافظ عبد المجید صاحب) نے حفظِ قرآنِ کریم کی عظیم سعادت حاصل کر لی ہے۔ اس بابرکت محفلِ دستارِ حفظ میں آپ کی شرکت ہمارے لیے بے حد خوشی اور سعادت کا باعث ہوگی۔',
+                    occasionBadge: 'بِفَضْلِ اللّٰہِ تَعَالٰی — پُروقار تقریبِ دستارِ حفظِ قرآن و تکمیلِ عالمہ کورس',
+                    intro: 'اَلْحَمْدُ لِلّٰهِ! ہمارے دو نورِ نظر حافظ عبد المنان اور حافظ عبد المتین (پسرانِ مکرم: حافظ عبد المجید صاحب، صدر و مدرس جامعہ تعلیم القرآن بستی سیاہ تھل مہوئی) نے حفظِ قرآنِ کریم کی عظیم سعادت حاصل کر لی ہے، اور ساتھ ہی ہمارے خاندان کی دو سعادت مند خواتین نے بھی حفظِ قرآنِ مجید اور عالمہ کورس کی تکمیل کا شرف حاصل کیا ہے۔ اس بابرکت محفلِ دستارِ حفظ و تکمیلِ علم میں آپ کی شرکت ہمارے لیے بے حد خوشی اور سعادت کا باعث ہوگی۔',
                     h1Label: 'فرزندِ ارجمند',
                     h1Name: 'حافظ عبد المنان',
                     h1Dua: 'سلمہ اللہ تعالیٰ',
@@ -1489,6 +1586,11 @@
                     h2Dua: 'سلمہ اللہ تعالیٰ',
                     sonOf: 'پسرانِ مکرم:',
                     father: 'حافظ عبد المجید صاحب (صدر و مدرس جامعہ تعلیم القرآن بستی سیاہ تھل مہوئی)',
+                    femaleHeading: 'سعادت مند خواتین (تکمیلِ حفظ و عالمہ کورس)',
+                    femaleBadge1: 'تکمیلِ حفظِ قرآنِ مجید',
+                    femaleItem1: 'زوجۂ مفتی عبد الغنی صاحب',
+                    femaleBadge2: 'تکمیلِ عالمہ کورس (درسِ نظامی)',
+                    femaleItem2: 'زوجۂ حافظ عبد الغفار صاحب',
                     hadithTrans: '"جس شخص نے قرآنِ مجید پڑھا اور اس پر عمل کیا، قیامت کے دن اس کے والدین کو ایک ایسا تاج پہنایا جائے گا جس کی روشنی دنیا کے گھروں میں چمکنے والے سورج کی روشنی سے بھی زیادہ حسین ہوگی۔" (سنن ابی داؤد / مشکوٰۃ المصابیح)',
                     cdHeading: 'تقریب کے آغاز میں باقی وقت',
                     cdDays: 'دن',
@@ -1561,9 +1663,8 @@
                     ],
                     vipGuestLabel: 'Special Invitation For:',
                     bismillahSub: 'We praise Him and send blessings upon His Noble Messenger',
-                    occasionBadge: 'By the Grace of Allah — Grand Dastar-e-Hifz-ul-Quran Ceremony',
-                    mainTitle: 'Sacred Milestone of Memorizing the Holy Quran',
-                    intro: 'Alhamdulillah! Our two beloved sons, Hafiz Abdul Manan and Hafiz Abdul Mateen (Sons of Hafiz Abdul Majeed), have been blessed with the noble honor of Hifz-ul-Quran. Your gracious presence at this blessed Dastar-e-Hifz ceremony will be a source of immense joy and honor for us.',
+                    occasionBadge: 'By the Grace of Allah — Grand Dastar-e-Hifz-ul-Quran & Takmeel-e-Alima Course Ceremony',
+                    intro: 'Alhamdulillah! Our two beloved sons, Hafiz Abdul Manan and Hafiz Abdul Mateen (Sons of Hafiz Abdul Majeed, Sadr-o-Mudarris, Jamia Taleem-ul-Quran, Basti Siahthal Mhooi), have been blessed with the noble honor of Hifz-ul-Quran, alongside two blessed women of our family who have completed Hifz-ul-Quran and the Alima Course. Your gracious presence at this blessed ceremony will be a source of immense joy and honor for us.',
                     h1Label: 'Beloved Son',
                     h1Name: 'Hafiz Abdul Manan',
                     h1Dua: 'May Allah bless him',
@@ -1572,6 +1673,11 @@
                     h2Dua: 'May Allah bless him',
                     sonOf: 'Sons of:',
                     father: 'Hafiz Abdul Majeed (Sadr-o-Mudarris, Jamia Taleem-ul-Quran, Basti Siahthal Mhooi)',
+                    femaleHeading: 'Blessed Family Scholars (Hifz & Alima Completion)',
+                    femaleBadge1: 'Completion of Hifz-ul-Quran',
+                    femaleItem1: 'Wife of Mufti Abdul Ghani',
+                    femaleBadge2: 'Completion of Alima Course (Dars-e-Nizami)',
+                    femaleItem2: 'Wife of Hafiz Abdul Ghaffar',
                     hadithTrans: '"Whoever recites the Quran and acts upon what is in it, his parents will be crowned on the Day of Resurrection with a crown whose light is brighter than the light of the sun in the houses of this world." (Sunan Abi Dawud / Mishkat al-Masabih)',
                     cdHeading: 'Time Remaining Until the Ceremony',
                     cdDays: 'Days',
@@ -1764,7 +1870,7 @@
                     text = 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n' +
                         '«مَنْ قَرَأَ الْقُرْآنَ وَعَمِلَ بِمَا فِيهِ أُلْبِسَ وَالِدَاهُ تَاجًا يَوْمَ الْقِيَامَةِ ضَوْءُهُ أَحْسَنُ مِنْ ضَوْءِ الشَّمْسِ»\n\n' +
                         greetingEn +
-                        '*Alhamdulillah!* Our two beloved sons, *Hafiz Abdul Manan* and *Hafiz Abdul Mateen* (Sons of *Hafiz Abdul Majeed*, Sadr-o-Mudarris, Jamia Taleem-ul-Quran, Basti Siahthal Mhooi), have been blessed with the noble honor of Hifz-ul-Quran. Your gracious presence at this blessed *Dastar-e-Hifz ceremony* will be a source of immense joy and honor for us.\n\n' +
+                        '*Alhamdulillah!* Our two beloved sons, *Hafiz Abdul Manan* and *Hafiz Abdul Mateen* (Sons of *Hafiz Abdul Majeed*, Sadr-o-Mudarris, Jamia Taleem-ul-Quran, Basti Siahthal Mhooi), have been blessed with the noble honor of Hifz-ul-Quran — alongside the blessed completion of *Hifz-ul-Quran by the wife of Mufti Abdul Ghani* and *Alima Course (Dars-e-Nizami) by the wife of Hafiz Abdul Ghaffar*. Your gracious presence at this blessed *Dastar-e-Hifz & Takmeel-e-Alima ceremony* will be a source of immense joy and honor for us.\n\n' +
                         '📅 *Date:* Thursday, 10 December 2026\n' +
                         '🕛 *Time:* 12:00 PM Sharp\n' +
                         '📍 *Venue:* Jamia Ashrafia, Bosan Road, Mankot, Multan\n\n' +
@@ -1785,7 +1891,7 @@
                         '«مَنْ قَرَأَ الْقُرْآنَ وَعَمِلَ بِمَا فِيهِ أُلْبِسَ وَالِدَاهُ تَاجًا يَوْمَ الْقِيَامَةِ ضَوْءُهُ أَحْسَنُ مِنْ ضَوْءِ الشَّمْسِ»\n\n' +
                         greetingUr +
                         '*اَلْحَمْدُ لِلّٰهِ!*\n' +
-                        'ہمارے دو نورِ نظر *حافظ عبد المنان* اور *حافظ عبد المتین* *(پسرانِ مکرم: حافظ عبد المجید صاحب، صدر و مدرس جامعہ تعلیم القرآن بستی سیاہ تھل مہوئی)* نے *حفظِ قرآنِ کریم* کی عظیم سعادت حاصل کر لی ہے۔ اس بابرکت *محفلِ دستارِ حفظ* میں آپ کی شرکت ہمارے لیے بے حد خوشی اور سعادت کا باعث ہوگی۔\n\n' +
+                        'ہمارے دو نورِ نظر *حافظ عبد المنان* اور *حافظ عبد المتین* *(پسرانِ مکرم: حافظ عبد المجید صاحب، صدر و مدرس جامعہ تعلیم القرآن بستی سیاہ تھل مہوئی)* نے *حفظِ قرآنِ کریم* کی عظیم سعادت حاصل کر لی ہے، اور ساتھ ہی *زوجۂ مفتی عبد الغنی صاحب (تکمیلِ حفظِ قرآن)* اور *زوجۂ حافظ عبد الغفار صاحب (تکمیلِ عالمہ کورس)* کی دستار و تکمیلِ علم کی سعادت بھی شامل ہے۔ اس بابرکت *تقریبِ دستارِ حفظِ قرآن و تکمیلِ عالمہ کورس* میں آپ کی شرکت ہمارے لیے بے حد خوشی اور سعادت کا باعث ہوگی۔\n\n' +
                         '📅 *تاریخ:* بروز جمعرات، 10 دسمبر 2026ء\n' +
                         '🕛 *وقت:* دوپہر 12:00 بجے (ٹھیک وقت پر)\n' +
                         '📍 *مقام:* جامعہ اشرفیہ، بوسن روڈ، مانکوٹ، ملتان\n\n' +
@@ -1852,7 +1958,6 @@
 
                 byId('bismillah-sub').textContent = t.bismillahSub;
                 byId('occasion-badge').textContent = t.occasionBadge;
-                byId('main-title').textContent = t.mainTitle;
                 byId('intro-paragraph').textContent = t.intro;
                 byId('h1-label').textContent = t.h1Label;
                 byId('h1-name').textContent = t.h1Name;
@@ -1862,6 +1967,11 @@
                 byId('h2-dua').textContent = t.h2Dua;
                 byId('son-of-label').textContent = t.sonOf;
                 byId('father-name').textContent = t.father;
+                byId('female-scholars-heading').textContent = t.femaleHeading;
+                byId('female-badge-1').textContent = t.femaleBadge1;
+                byId('female-item-1').textContent = t.femaleItem1;
+                byId('female-badge-2').textContent = t.femaleBadge2;
+                byId('female-item-2').textContent = t.femaleItem2;
                 byId('hadith-trans').textContent = t.hadithTrans;
 
                 byId('countdown-heading').textContent = t.cdHeading;
@@ -1952,13 +2062,13 @@
                 var icsLines = [
                     'BEGIN:VCALENDAR',
                     'VERSION:2.0',
-                    'PRODID:-//Dastar-e-Hifz//Jamia Ashrafia Bosan Road Mankot Multan//EN',
+                    'PRODID:-//Dastar-e-Hifz-Alima//Jamia Ashrafia Bosan Road Mankot Multan//EN',
                     'BEGIN:VEVENT',
-                    'SUMMARY:Dastar-e-Hifz-ul-Quran - Hafiz Abdul Manan & Hafiz Abdul Mateen',
+                    'SUMMARY:Dastar-e-Hifz-ul-Quran & Takmeel-e-Alima Course Ceremony',
                     'DTSTART:20261210T070000Z',
                     'DTEND:20261210T100000Z',
                     'LOCATION:Jamia Ashrafia, Bosan Road, Mankot, Multan',
-                    'DESCRIPTION:Dastar-e-Hifz ceremony of Hafiz Abdul Manan and Hafiz Abdul Mateen (Sons of Hafiz Abdul Majeed). Hosted by Mufti Abdul Ghani (0305-7595641).',
+                    'DESCRIPTION:Dastar-e-Hifz-ul-Quran (Hafiz Abdul Manan, Hafiz Abdul Mateen & Wife of Mufti Abdul Ghani) and Takmeel-e-Alima Course (Wife of Hafiz Abdul Ghaffar). Hosted by Mufti Abdul Ghani (0305-7595641).',
                     'END:VEVENT',
                     'END:VCALENDAR'
                 ].join('\r\n');
