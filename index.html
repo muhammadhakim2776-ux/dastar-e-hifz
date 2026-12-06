@@ -7,7 +7,7 @@
 
     <!-- Open Graph Meta Tags for Clean WhatsApp Link Previews -->
     <meta property="og:title" content="دعوتِ دستارِ حفظِ قرآن | حافظ عبد المنان و حافظ عبد المتین">
-    <meta property="og:description" content="بروز جمعرات، 10 دسمبر 2026ء، دوپہر 12:00 بجے بمقام جامعہ اشرفیہ، مانکوٹ۔ منجانب: مفتی عبد الغنی و جملہ اہلِ خانہ">
+    <meta property="og:description" content="بروز جمعرات، 10 دسمبر 2026ء، دوپہر 12:00 بجے بمقام جامعہ اشرفیہ، بوسن روڈ، مانکوٹ۔ منجانب: مفتی عبد الغنی و جملہ اہلِ خانہ">
     <meta property="og:type" content="website">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -502,8 +502,34 @@
         }
 
         .bismillah-sub {
+            font-size: 0.98rem;
+            color: rgba(254, 246, 216, 0.9);
+            margin-bottom: 14px;
+        }
+
+        /* Top Calligraphic Hadith Banner right beneath Bismillah / Khutbah */
+        .top-hadith-banner {
+            max-width: 680px;
+            margin: 12px auto 14px;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.14) 0%, rgba(2, 44, 34, 0.88) 50%, rgba(212, 175, 55, 0.14) 100%);
+            border: 1.5px solid rgba(212, 175, 55, 0.72);
+            border-radius: 18px;
+            padding: 14px 20px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35), inset 0 0 18px rgba(243, 229, 171, 0.12);
+            text-align: center;
+        }
+
+        .top-hadith-arabic {
+            font-size: 1.48rem;
+            font-weight: 700;
+            color: var(--gold-bright);
+            text-shadow: 0 2px 10px rgba(212, 175, 55, 0.35);
+            margin-bottom: 4px;
+        }
+
+        .top-hadith-translation {
             font-size: 0.95rem;
-            color: rgba(254, 246, 216, 0.85);
+            color: var(--gold-pale);
         }
 
         .gold-divider {
@@ -511,7 +537,7 @@
             align-items: center;
             justify-content: center;
             gap: 12px;
-            margin: 18px auto;
+            margin: 16px auto;
             max-width: 360px;
         }
 
@@ -680,29 +706,6 @@
             font-size: 1.28rem;
             font-weight: 700;
             color: var(--gold-bright);
-        }
-
-        /* Hadith Box */
-        .hadith-box {
-            max-width: 700px;
-            margin: 0 auto 28px;
-            background: linear-gradient(135deg, rgba(212, 175, 55, 0.09), rgba(2, 44, 34, 0.78));
-            border-right: 4px solid var(--gold-metallic);
-            border-left: 4px solid var(--gold-metallic);
-            border-radius: 18px;
-            padding: 18px 20px;
-            text-align: center;
-        }
-
-        .hadith-arabic {
-            font-size: 1.28rem;
-            color: var(--gold-pale);
-            margin-bottom: 8px;
-        }
-
-        .hadith-translation {
-            font-size: 0.94rem;
-            color: rgba(252, 250, 242, 0.92);
         }
 
         /* Live Countdown Timer Section */
@@ -1197,20 +1200,21 @@
                 <circle cx="25" cy="25" r="5" fill="currentColor"/>
                 <circle cx="15" cy="52" r="2.5" fill="currentColor"/>
                 <circle cx="52" cy="15" r="2.5" fill="currentColor"/>
-            </svg>
-            <svg class="corner-ornament corner-br" viewBox="0 0 100 100" fill="none">
-                <path d="M5 95V25C5 13.9543 13.9543 5 25 5H95" stroke="currentColor" stroke-width="3"/>
-                <path d="M15 85V30C15 21.7157 21.7157 15 30 15H85" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M25 55V35C25 29.4772 29.4772 25 35 25H55" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
-                <circle cx="25" cy="25" r="5" fill="currentColor"/>
-                <circle cx="15" cy="52" r="2.5" fill="currentColor"/>
-                <circle cx="52" cy="15" r="2.5" fill="currentColor"/>
-            </svg>
-
-            <!-- Bismillah Sacred Header -->
+            <!-- Bismillah Sacred Header & Top Hadith Banner -->
             <div class="bismillah-block">
                 <div class="bismillah-arabic arabic-font">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
                 <div id="bismillah-sub" class="bismillah-sub arabic-font">نَحْمَدُهُ وَنُصَلِّي عَلَى رَسُولِهِ الْكَرِيمِ</div>
+
+                <!-- Original Crown of Light Hadith Placed Directly Below Bismillah & Khutbah -->
+                <div class="top-hadith-banner">
+                    <p class="top-hadith-arabic arabic-font">
+                        «مَنْ قَرَأَ الْقُرْآنَ وَعَمِلَ بِمَا فِيهِ أُلْبِسَ وَالِدَاهُ تَاجًا يَوْمَ الْقِيَامَةِ ضَوْءُهُ أَحْسَنُ مِنْ ضَوْءِ الشَّمْسِ فِي بُيُوتِ الدُّنْيَا»
+                    </p>
+                    <p id="hadith-trans" class="top-hadith-translation">
+                        "جس شخص نے قرآنِ مجید پڑھا اور اس پر عمل کیا، قیامت کے دن اس کے والدین کو ایک ایسا تاج پہنایا جائے گا جس کی روشنی دنیا کے گھروں میں چمکنے والے سورج کی روشنی سے بھی زیادہ حسین ہوگی۔" (سنن ابی داؤد / مشکوٰۃ المصابیح)
+                    </p>
+                </div>
+
                 <div class="gold-divider">
                     <span class="gold-divider-line"></span>
                     <span class="gold-divider-diamond"></span>
@@ -1273,16 +1277,6 @@
                     <span id="son-of-label" class="father-label">پسرانِ مکرم:</span>
                     <span id="father-name" class="father-name t-heading">حافظ عبد المجید صاحب</span>
                 </div>
-
-                <!-- Hadith Highlight -->
-                <div class="hadith-box">
-                    <p class="hadith-arabic arabic-font">
-                        «مَنْ قَرَأَ الْقُرْآنَ وَعَمِلَ بِمَا فِيهِ أُلْبِسَ وَالِدَاهُ تَاجًا يَوْمَ الْقِيَامَةِ ضَوْءُهُ أَحْسَنُ مِنْ ضَوْءِ الشَّمْسِ»
-                    </p>
-                    <p id="hadith-trans" class="hadith-translation">
-                        "جس شخص نے قرآنِ مجید پڑھا (حفظ کیا) اور اس پر عمل کیا، قیامت کے دن اس کے والدین کو ایک ایسا نورانی تاج (تاجِ نور) پہنایا جائے گا جس کی روشنی سورج کی روشنی سے بھی زیادہ حسین ہوگی۔" (سنن ابی داؤد)
-                    </p>
-                </div>
             </section>
 
             <!-- Live Countdown Timer (December 10, 2026 at 12:00:00 PM PKT) -->
@@ -1329,12 +1323,12 @@
                     <div class="info-card">
                         <span class="info-icon">🕌</span>
                         <span id="venue-lbl" class="info-lbl">مقام / جامعہ</span>
-                        <span id="venue-val" class="info-val">جامعہ اشرفیہ، مانکوٹ</span>
+                        <span id="venue-val" class="info-val">جامعہ اشرفیہ، بوسن روڈ، مانکوٹ</span>
                     </div>
                 </div>
 
                 <div class="venue-actions">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Jamia+Ashrafia+Mankot" target="_blank" rel="noopener noreferrer" class="btn-royal-outline">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jamia+Ashrafia+Bosan+Road+Mankot" target="_blank" rel="noopener noreferrer" class="btn-royal-outline">
                         <span id="btn-maps">گوگل میپس پر راستہ دیکھیں 📍</span>
                     </a>
                     <button type="button" id="btn-download-cal" class="btn-royal-outline">
@@ -1355,7 +1349,7 @@
                     <div class="org-card">
                         <div>
                             <div id="org1-name" class="org-name">مفتی عبد الغنی</div>
-                            <div id="org1-role" class="org-role">بڑے بھائی و مدرس جامعہ اشرفیہ، مانکوٹ</div>
+                            <div id="org1-role" class="org-role">بڑے بھائی و مدرس جامعہ اشرفیہ، بوسن روڈ، مانکوٹ</div>
                             <div class="org-phone">0305-7595641</div>
                         </div>
                         <div class="org-btns">
@@ -1431,11 +1425,11 @@
                 <div class="hosts-box">
                     <p id="hosts-lbl" class="hosts-lbl">متمنیِ دید و داعی (منجانب):</p>
                     <h4 id="sender-name" class="sender-name gold-gradient-text t-heading">مفتی عبد الغنی</h4>
-                    <p id="sender-role" class="sender-role">(بڑے بھائی و مدرس جامعہ اشرفیہ، مانکوٹ)</p>
+                    <p id="sender-role" class="sender-role">(بڑے بھائی و مدرس جامعہ اشرفیہ، بوسن روڈ، مانکوٹ)</p>
 
                     <div class="family-divider">
                         <p id="family-main" class="family-main">حافظ عبد المجید صاحب (والدِ محترم) و جملہ اہلِ خانہ</p>
-                        <p id="family-sub" class="family-sub">بشمول محمد حاکم و تمام عزیز و اقارب — مانکوٹ</p>
+                        <p id="family-sub" class="family-sub">بشمول محمد حاکم و تمام عزیز و اقارب — بوسن روڈ، مانکوٹ</p>
                     </div>
                 </div>
 
@@ -1495,7 +1489,7 @@
                     h2Dua: 'سلمہ اللہ تعالیٰ',
                     sonOf: 'پسرانِ مکرم:',
                     father: 'حافظ عبد المجید صاحب',
-                    hadithTrans: '"جس شخص نے قرآنِ مجید پڑھا (حفظ کیا) اور اس پر عمل کیا، قیامت کے دن اس کے والدین کو ایک ایسا نورانی تاج (تاجِ نور) پہنایا جائے گا جس کی روشنی سورج کی روشنی سے بھی زیادہ حسین ہوگی۔" (سنن ابی داؤد)',
+                    hadithTrans: '"جس شخص نے قرآنِ مجید پڑھا اور اس پر عمل کیا، قیامت کے دن اس کے والدین کو ایک ایسا تاج پہنایا جائے گا جس کی روشنی دنیا کے گھروں میں چمکنے والے سورج کی روشنی سے بھی زیادہ حسین ہوگی۔" (سنن ابی داؤد / مشکوٰۃ المصابیح)',
                     cdHeading: 'تقریب کے آغاز میں باقی وقت',
                     cdDays: 'دن',
                     cdHours: 'گھنٹے',
@@ -1508,13 +1502,13 @@
                     timeLbl: 'وقتِ تقریب',
                     timeVal: 'دوپہر 12:00 بجے (ٹھیک وقت پر)',
                     venueLbl: 'مقام / جامعہ',
-                    venueVal: 'جامعہ اشرفیہ، مانکوٹ',
+                    venueVal: 'جامعہ اشرفیہ، بوسن روڈ، مانکوٹ',
                     btnMaps: 'گوگل میپس پر راستہ دیکھیں 📍',
                     btnCal: 'کیلنڈر میں محفوظ کریں 📅',
                     orgBadge: 'رہنمائی و استقبالیہ',
                     orgTitle: 'منتظمین و رابطہ',
                     org1Name: 'مفتی عبد الغنی',
-                    org1Role: 'بڑے بھائی و مدرس جامعہ اشرفیہ، مانکوٹ',
+                    org1Role: 'بڑے بھائی و مدرس جامعہ اشرفیہ، بوسن روڈ، مانکوٹ',
                     org2Name: 'حافظ رحمت اللہ',
                     org2Role: 'منتظمِ تقریب',
                     org3Name: 'حافظ عبد الغفار',
@@ -1534,9 +1528,9 @@
                     privateConfirm: 'جزاک اللہ خیر! آپ کی دعا اور نجی پیغام مفتی عبد الغنی صاحب کے واٹس ایپ پر بھیجنے کے لیے تیار ہے۔',
                     hostsLbl: 'متمنیِ دید و داعی (منجانب):',
                     senderName: 'مفتی عبد الغنی',
-                    senderRole: '(بڑے بھائی و مدرس جامعہ اشرفیہ، مانکوٹ)',
+                    senderRole: '(بڑے بھائی و مدرس جامعہ اشرفیہ، بوسن روڈ، مانکوٹ)',
                     familyMain: 'حافظ عبد المجید صاحب (والدِ محترم) و جملہ اہلِ خانہ',
-                    familySub: 'بشمول محمد حاکم و تمام عزیز و اقارب — مانکوٹ',
+                    familySub: 'بشمول محمد حاکم و تمام عزیز و اقارب — بوسن روڈ، مانکوٹ',
                     creditLine: 'تیار کردہ: محمد حاکم',
                     toastCopied: 'ذاتی دعوت نامے کا لنک کاپی ہو گیا ہے!',
                     toastCal: 'تقریب کی تاریخ کیلنڈر کے لیے ڈاؤن لوڈ ہو گئی ہے!',
@@ -1566,7 +1560,7 @@
                         { label: 'Clear ✕', clear: true }
                     ],
                     vipGuestLabel: 'Special Invitation For:',
-                    bismillahSub: 'In the Name of Allah, the Most Gracious, the Most Merciful',
+                    bismillahSub: 'We praise Him and send blessings upon His Noble Messenger',
                     occasionBadge: 'By the Grace of Allah — Grand Dastar-e-Hifz-ul-Quran Ceremony',
                     mainTitle: 'Sacred Milestone of Memorizing the Holy Quran',
                     intro: 'Alhamdulillah! Our two beloved sons, Hafiz Abdul Manan and Hafiz Abdul Mateen (Sons of Hafiz Abdul Majeed), have been blessed with the noble honor of Hifz-ul-Quran. Your gracious presence at this blessed Dastar-e-Hifz ceremony will be a source of immense joy and honor for us.',
@@ -1578,7 +1572,7 @@
                     h2Dua: 'May Allah bless him',
                     sonOf: 'Beloved Sons of:',
                     father: 'Hafiz Abdul Majeed',
-                    hadithTrans: '"Whoever recites the Quran and acts upon what is in it, his parents will be crowned on the Day of Resurrection with a crown whose light is more radiant than the light of the sun." (Sunan Abi Dawud)',
+                    hadithTrans: '"Whoever recites the Quran and acts upon what is in it, his parents will be crowned on the Day of Resurrection with a crown whose light is brighter than the light of the sun in the houses of this world." (Sunan Abi Dawud / Mishkat al-Masabih)',
                     cdHeading: 'Time Remaining Until the Ceremony',
                     cdDays: 'Days',
                     cdHours: 'Hours',
@@ -1591,13 +1585,13 @@
                     timeLbl: 'Ceremony Time',
                     timeVal: '12:00 PM Sharp',
                     venueLbl: 'Institution / Venue',
-                    venueVal: 'Jamia Ashrafia, Mankot',
+                    venueVal: 'Jamia Ashrafia, Bosan Road, Mankot',
                     btnMaps: 'Open in Google Maps 📍',
                     btnCal: 'Add to Calendar 📅',
                     orgBadge: 'Reception & Guidance',
                     orgTitle: 'Organizers & Contact',
                     org1Name: 'Mufti Abdul Ghani',
-                    org1Role: 'Elder Brother & Teacher at Jamia Ashrafia, Mankot',
+                    org1Role: 'Elder Brother & Teacher at Jamia Ashrafia, Bosan Road, Mankot',
                     org2Name: 'Hafiz Rehmatullah',
                     org2Role: 'Ceremony Organizer',
                     org3Name: 'Hafiz Abdul Ghaffar',
@@ -1617,9 +1611,9 @@
                     privateConfirm: 'JazakAllah Khair! Your private blessing and message have been prepared for Mufti Abdul Ghani on WhatsApp.',
                     hostsLbl: 'Cordially Invited By (Hosts):',
                     senderName: 'Mufti Abdul Ghani',
-                    senderRole: '(Elder Brother & Teacher at Jamia Ashrafia, Mankot)',
+                    senderRole: '(Elder Brother & Teacher at Jamia Ashrafia, Bosan Road, Mankot)',
                     familyMain: 'Hafiz Abdul Majeed (Father) & Entire Family',
-                    familySub: 'Including Muhammad Hakim & Respected Relatives — Mankot',
+                    familySub: 'Including Muhammad Hakim & Respected Relatives — Bosan Road, Mankot',
                     creditLine: 'Designed by Muhammad Hakim',
                     toastCopied: 'Personalized guest link copied to clipboard!',
                     toastCal: 'Event calendar file (.ics) downloaded!',
@@ -1767,18 +1761,19 @@
                         ? '✨ *Special Invitation For: ' + currentGuest + '* ✨\nAssalamu Alaikum Wa Rahmatullahi Wa Barakatuh,\n\n'
                         : 'Assalamu Alaikum Wa Rahmatullahi Wa Barakatuh,\n\n';
 
-                    text = 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n\n' +
+                    text = 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n' +
+                        '«مَنْ قَرَأَ الْقُرْآنَ وَعَمِلَ بِمَا فِيهِ أُلْبِسَ وَالِدَاهُ تَاجًا يَوْمَ الْقِيَامَةِ ضَوْءُهُ أَحْسَنُ مِنْ ضَوْءِ الشَّمْسِ»\n\n' +
                         greetingEn +
                         '*Alhamdulillah!* Our two beloved sons, *Hafiz Abdul Manan* and *Hafiz Abdul Mateen* (Sons of *Hafiz Abdul Majeed*), have been blessed with the noble honor of Hifz-ul-Quran. Your gracious presence at this blessed *Dastar-e-Hifz ceremony* will be a source of immense joy and honor for us.\n\n' +
                         '📅 *Date:* Thursday, 10 December 2026\n' +
                         '🕛 *Time:* 12:00 PM Sharp\n' +
-                        '📍 *Venue:* Jamia Ashrafia, Mankot\n\n' +
+                        '📍 *Venue:* Jamia Ashrafia, Bosan Road, Mankot\n\n' +
                         '📞 *Organizers & Contact:*\n' +
                         '• Mufti Abdul Ghani: 0305-7595641\n' +
                         '• Hafiz Rehmatullah: 0303-7168274\n' +
                         '• Hafiz Abdul Ghaffar: 0329-6098231\n\n' +
                         '*Cordially Invited By:*\n' +
-                        '*Mufti Abdul Ghani* (Elder Brother & Teacher at Jamia Ashrafia, Mankot)\n' +
+                        '*Mufti Abdul Ghani* (Elder Brother & Teacher at Jamia Ashrafia, Bosan Road, Mankot)\n' +
                         'Hafiz Abdul Majeed, Muhammad Hakim & Entire Family\n\n' +
                         '🔗 *Open Your Exclusive Invitation Card:*\n' + shareUrl;
                 } else {
@@ -1786,19 +1781,20 @@
                         ? '✨ *خصوصی دعوت نامہ برائے: ' + currentGuest + '* ✨\nاَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ\n\n'
                         : 'اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ\n\n';
 
-                    text = 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n\n' +
+                    text = 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ\n' +
+                        '«مَنْ قَرَأَ الْقُرْآنَ وَعَمِلَ بِمَا فِيهِ أُلْبِسَ وَالِدَاهُ تَاجًا يَوْمَ الْقِيَامَةِ ضَوْءُهُ أَحْسَنُ مِنْ ضَوْءِ الشَّمْسِ»\n\n' +
                         greetingUr +
                         '*اَلْحَمْدُ لِلّٰهِ!*\n' +
                         'ہمارے دو نورِ نظر *حافظ عبد المنان* اور *حافظ عبد المتین* *(پسران: حافظ عبد المجید صاحب)* نے *حفظِ قرآنِ کریم* کی عظیم سعادت حاصل کر لی ہے۔ اس بابرکت *محفلِ دستارِ حفظ* میں آپ کی شرکت ہمارے لیے بے حد خوشی اور سعادت کا باعث ہوگی۔\n\n' +
                         '📅 *تاریخ:* بروز جمعرات، 10 دسمبر 2026ء\n' +
                         '🕛 *وقت:* دوپہر 12:00 بجے (ٹھیک وقت پر)\n' +
-                        '📍 *مقام:* جامعہ اشرفیہ، مانکوٹ\n\n' +
+                        '📍 *مقام:* جامعہ اشرفیہ، بوسن روڈ، مانکوٹ\n\n' +
                         '📞 *منتظمین و رابطہ:*\n' +
                         '• مفتی عبد الغنی: 0305-7595641\n' +
                         '• حافظ رحمت اللہ: 0303-7168274\n' +
                         '• حافظ عبد الغفار: 0329-6098231\n\n' +
                         '*منجانب:*\n' +
-                        '*مفتی عبد الغنی* (بڑے بھائی و مدرس جامعہ اشرفیہ، مانکوٹ)\n' +
+                        '*مفتی عبد الغنی* (بڑے بھائی و مدرس جامعہ اشرفیہ، بوسن روڈ، مانکوٹ)\n' +
                         'حافظ عبد المجید صاحب، محمد حاکم و جملہ اہلِ خانہ\n\n' +
                         '🔗 *اپنا ذاتی دعوت نامہ کارڈ کھولنے کے لیے لنک پر کلک کریں:*\n' + shareUrl;
                 }
@@ -1923,7 +1919,7 @@
 
             // Live Real-Time Countdown targeting 2026-12-10T12:00:00+05:00
             function updateCountdown() {
-                var targetTime = new Date('2026-12-10T12:00:00+05:00').getTime();
+                var targetTime = Date.UTC(2026, 11, 10, 7, 0, 0); // Dec 10, 2026 12:00:00 PM PKT (UTC+5)
                 var now = new Date().getTime();
                 var diff = targetTime - now;
 
@@ -1932,6 +1928,12 @@
                     byId('cd-hours').textContent = '00';
                     byId('cd-minutes').textContent = '00';
                     byId('cd-seconds').textContent = '00';
+                    var headingEl = byId('countdown-heading');
+                    if (headingEl) {
+                        headingEl.textContent = currentLang === 'en'
+                            ? 'Event is Live / Completed'
+                            : 'تقریب جاری ہے / منعقد ہو چکی ہے';
+                    }
                     return;
                 }
 
@@ -1950,12 +1952,12 @@
                 var icsLines = [
                     'BEGIN:VCALENDAR',
                     'VERSION:2.0',
-                    'PRODID:-//Dastar-e-Hifz//Jamia Ashrafia Mankot//EN',
+                    'PRODID:-//Dastar-e-Hifz//Jamia Ashrafia Bosan Road Mankot//EN',
                     'BEGIN:VEVENT',
                     'SUMMARY:Dastar-e-Hifz-ul-Quran - Hafiz Abdul Manan & Hafiz Abdul Mateen',
                     'DTSTART:20261210T070000Z',
                     'DTEND:20261210T100000Z',
-                    'LOCATION:Jamia Ashrafia, Mankot',
+                    'LOCATION:Jamia Ashrafia, Bosan Road, Mankot',
                     'DESCRIPTION:Dastar-e-Hifz ceremony of Hafiz Abdul Manan and Hafiz Abdul Mateen (Sons of Hafiz Abdul Majeed). Hosted by Mufti Abdul Ghani (0305-7595641).',
                     'END:VEVENT',
                     'END:VCALENDAR'
@@ -2008,7 +2010,7 @@
             /* ======================================================================
                INITIALIZATION & SMART GUEST VS. HOST MODE DETECTION
                ====================================================================== */
-            document.addEventListener('DOMContentLoaded', function () {
+            function initInvitationPage() {
                 var openHostParam = false;
                 try {
                     var params = new URLSearchParams(window.location.search);
@@ -2112,7 +2114,13 @@
 
                 updateCountdown();
                 setInterval(updateCountdown, 1000);
-            });
+            }
+
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initInvitationPage);
+            } else {
+                initInvitationPage();
+            }
         })();
     </script>
 </body>
